@@ -1,2 +1,3 @@
 my self kavya
 i am 3rd cscs
+git pull --which helps you to get the existing code from repository init your local device in the code 
